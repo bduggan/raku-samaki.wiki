@@ -4,7 +4,7 @@ Samaki is a tool for metaprogramming, data wrangling and visualization  It is a 
 
 <img  alt="samaki-flow" src="https://github.com/user-attachments/assets/3f70b918-85b9-4f1f-849f-da434c5ff902" />
 
-Inputs can be SQL, bash, Python, Raku, Perl, Ruby, Overpass QL, random LLM input, or really anything.  The "type" of a cell determines which plugin handles it.
+Inputs can be SQL, bash, Python, Raku, Perl, Ruby, Overpass QL, random LLM input, or really anything.  The "type" of a cell (before the colon) determines which plugin handles it.
 
 The filename indicates the output that is expected, and the suffix is used to find a suitable output handler.
 
